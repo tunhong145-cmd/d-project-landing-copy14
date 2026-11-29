@@ -1,0 +1,23 @@
+/* C-specific fit. Keep the existing, separate legacy form route usable. */
+.app.honey-amber #c-estimate-header {
+  min-height: 193px;
+  padding: max(24px, env(safe-area-inset-top)) 24px 38px;
+  background: #f7efe1;
+}
+.app.honey-amber #c-estimate-header h1 {
+  font-size: clamp(27px, 7.9vw, 38px);
+  line-height: 1.16;
+}
+.app.honey-amber #c-estimate-header + #calculator { margin-top: -16px; --optical-gutter: 12px; }
+.app.honey-amber.copper-c-form .intro-module { background: linear-gradient(120deg, #fcf4e8, #f5e6cf); }
+.honey-amber .result-title { color: var(--optical-accent); }
+@media (max-width: 360px) {
+  .app.honey-amber #c-estimate-header { padding-inline: 18px; }
+  .app.honey-amber #c-estimate-header + #calculator { --optical-gutter: 9px; }
+}
+@media (max-height: 760px) {
+  .app.honey-amber #c-estimate-header { min-height: 170px; padding-block: 16px 32px; }
+}
+@media (max-width: 360px) and (max-height: 760px) {
+  .app.honey-amber #c-estimate-header { min-height: 162px; padding-block: 15px 26px; }
+}
